@@ -1,0 +1,9 @@
+{
+  "orgId": "team_QNKcOAJVvzX6TSKOL2B2pZV5",
+  "settings": {
+    "framework": "nextjs",
+    "installCommand": "npm install",
+    "buildCommand": "npm run build",
+    "outputDirectory": ".next"
+  }
+}
